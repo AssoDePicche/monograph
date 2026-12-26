@@ -10,18 +10,12 @@
   twoside
 ]{abntex2}
 
-\usepackage[num]{abntex2cite}
+\usepackage{ifsp-monograph}
 \usepackage{amsfonts}
-\usepackage{amsmath}
-\usepackage{amssymb}
 \usepackage{caption}
-\usepackage[T1]{fontenc}
 \usepackage{glossaries}
 \usepackage{icomma}
-\usepackage{indentfirst}
-\usepackage[utf8]{inputenc}
 \usepackage{mathtools}
-\usepackage{microtype}
 \usepackage{tikz}
 \usepackage{titlecaps}
 
@@ -33,59 +27,46 @@
 \newglossaryentry{latex}
 {
     name=latex,
-    description={Is a markup language specially suited 
+    description={Is a markup language specially suited
     for scientific documents}
 }
 
 \begin{document}
 
 \include{pre/cover}
-
 \newpage
 
 \include{pre/title-page}
-
 \newpage
 
 \include{pre/approval-page}
-
 \newpage
 
 \include{pre/dedication}
-
 \newpage
 
 \include{pre/acknowledgments}
-
 \newpage
 
 \include{pre/epigraph}
-
 \newpage
 
 \renewcommand\contentsname{{\fontfamily{bch}\selectfont Sumário}}
 \tableofcontents
 
 \printglossaries
-
 \newpage
 
 \include{pre/abstract-pt-br}
-
 \include{pre/abstract-en-us}
 
 \renewcommand{\ABNTEXchapterfont}{\fontfamily{bch}\selectfont}
-
 \renewcommand{\ABNTEXchapterfontsize}{\HUGE}
 
 \include{chapters/introduction}
-
 \include{chapters/literature-review}
-
 \include{chapters/methodology}
-
 \include{chapters/results-and-discussion}
-
 \include{chapters/schedule}
 
 \bibliography{bibliography.bib}
